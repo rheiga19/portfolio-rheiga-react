@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: rgba(212, 212, 216, 0.25);
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+@keyframes rocket-rumble {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(-0.6px, 0.5px);
+  }
+  50% {
+    transform: translate(0.6px, -0.5px);
+  }
+  75% {
+    transform: translate(-0.4px, -0.4px);
+  }
+}
+
+@keyframes thruster-flicker {
+  0%, 100% {
+    transform: scaleY(1) scaleX(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scaleY(1.35) scaleX(0.85);
+    opacity: 0.7;
+  }
+}
+
+.animate-rocket-rumble {
+  animation: rocket-rumble 0.16s infinite ease-in-out;
+}
+
+.animate-thruster-flicker {
+  animation: thruster-flicker 0.14s infinite ease-in-out;
+}

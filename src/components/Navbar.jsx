@@ -22,7 +22,7 @@ export default function Navbar() {
             className="w-9 h-9 transition-transform duration-300 group-hover:scale-105"
           />
           <span className="font-semibold tracking-tight text-zinc-100">
-            Rheiga<span className="text-zinc-500">.dev</span>
+            Rheiga Ruhul Qudus
           </span>
         </a>
 
